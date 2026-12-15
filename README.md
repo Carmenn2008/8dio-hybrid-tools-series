@@ -74,3 +74,4 @@ Hosts that only load VST2 cannot run 7.4. Keep 7.3 installed side by side until 
 8dio and Hybrid Tools are trademarks of their respective owners. KONTAKT is a registered trademark of Native Instruments. This page describes Windows 10 and Windows 11 releases of the Hybrid Tools Series installer and is not affiliated with the trademark holders.
 
 <!-- m:f0aae37d21 -->
+
